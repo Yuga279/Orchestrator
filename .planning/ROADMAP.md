@@ -8,13 +8,14 @@
 | # | Phase | Goal | Requirements | Success criteria (count) |
 |---|-------|------|--------------|---------------------------|
 | 1 | Foundation & safe execution | Auditable runs and policy-gated commands | EXEC-01, EXEC-02, EXEC-03 | 3 |
+| 01.1 | Cursor-native host integration (INSERTED) | Orchestrator usable from Cursor like GSD; no separate LLM API keys | HOST-01 | TBD |
 | 2 | Spec & traceability | Canonical spec from one-liner to SRS | SPEC-01, SPEC-02, SPEC-03 | 3 |
 | 3 | Planning & clarification | Plans + Q&A + approval paths | PLAN-01, PLAN-02, PLAN-03 | 3 |
 | 4 | Research & quality artifacts | Feasibility memos; edge and test cases | RSCH-01, RSCH-02, QUAL-01, QUAL-02 | 4 |
 | 5 | TDD & debug loop | Test-first enforcement where configured; failure loop | QUAL-03, DBG-01, DBG-02 | 3 |
 | 6 | Observability & extensions | Unified logs; skills and hooks | OBS-01, OBS-02, EXT-01, EXT-02 | 4 |
 
-**Total v1 requirements mapped:** 20 / 20 ✓
+**Total v1 requirements mapped:** 21 / 21 ✓
 
 ---
 
@@ -32,6 +33,24 @@
 **Dependencies:** None (foundation).
 
 ---
+
+### Phase 01.1: Cursor-native host integration — GSD-style workflows in Cursor without separate API keys (use Cursor Claude / editor host) (INSERTED)
+
+**Goal:** Deliver repo-local GSD-like affordances (rules, slash commands, optional MCP) so the SDLC orchestrator runs **inside Cursor** using the **host** model only—**no** standalone OpenAI (or other) API key required for normal use.
+
+**Requirements:** HOST-01
+
+**Success criteria (draft — refine at plan time):**
+1. Documented path to invoke orchestrator flows from Cursor without configuring an external chat API key for those flows.
+2. Parity with “GSD in Cursor” expectations: workflows live in-repo; agent reads `.planning/` and project context like existing GSD commands.
+3. Clear boundary: what uses Cursor’s model vs what uses local CLI only (no secret keys in repo).
+
+**Depends on:** Phase 1 (execution + audit primitives).
+
+**Plans:** 0 plans
+
+Plans:
+- [ ] TBD (run `/gsd:plan-phase 01.1` to break down)
 
 ## Phase 2: Spec & traceability
 
@@ -111,8 +130,9 @@
 
 ## Notes
 
+- **Phase 01.1 (INSERTED):** Urgent insertion between Phase 1 and Phase 2. **Recommended order:** 1 → 01.1 → 2 so execution and audit exist before binding the SDLC UX to Cursor (rules, commands, MCP, or extension — to be decided in `/gsd:plan-phase 01.1`). No separate OpenAI (or other) API keys for the host model: use **Cursor’s built-in agent / Claude** and editor affordances only.
 - **Parallelization:** Phases are sequential by dependency; tasks within a phase may be parallelized where independent (per config).
 - **Research / plan-check / verifier:** Enabled in `config.json` for downstream `/gsd:plan-phase` and execution workflows.
 
 ---
-*Last updated: 2026-04-09 after roadmap creation*
+*Last updated: 2026-04-09 after inserting Phase 01.1*

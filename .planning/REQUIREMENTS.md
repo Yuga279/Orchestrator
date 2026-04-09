@@ -49,6 +49,10 @@
 - [ ] **EXT-01**: User can attach **skills** (reusable instruction/procedure packs) to a project or phase.
 - [ ] **EXT-02**: System exposes **hooks** at defined lifecycle events (e.g. before/after plan, before/after test run) with timeout and failure policy.
 
+### Host & editor (Cursor)
+
+- [ ] **HOST-01**: User can drive orchestrator workflows from **Cursor** (rules, commands, and/or MCP) using the **editor-hosted model** (e.g. Cursor Claude); **no separate LLM API key** (OpenAI or otherwise) is required solely to use the orchestrator’s SDLC flows in the IDE.
+
 ## v2 Requirements
 
 ### Multiplayer & governance
@@ -59,7 +63,7 @@
 ### Deeper integrations
 
 - **INT-01**: First-class CI export (GitHub Actions / generic YAML snippets) from plans.
-- **INT-02**: Editor or LSP companion for in-IDE triggers.
+- **INT-02**: Editor or LSP companion for in-IDE triggers beyond Cursor-first **HOST-01** (other IDEs, deeper LSP).
 
 ## Out of Scope
 
@@ -93,12 +97,13 @@
 | OBS-02 | Phase 6 | Pending |
 | EXT-01 | Phase 6 | Pending |
 | EXT-02 | Phase 6 | Pending |
+| HOST-01 | Phase 01.1 | Pending |
 
 **Coverage:**
-- v1 requirements: 20 total
-- Mapped to phases: 20
+- v1 requirements: 21 total
+- Mapped to phases: 21
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-04-09*  
-*Last updated: 2026-04-09 after initial definition*
+*Last updated: 2026-04-09 after inserting Phase 01.1 + HOST-01*

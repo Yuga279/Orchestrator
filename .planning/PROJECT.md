@@ -23,6 +23,7 @@ A unified application that runs an end-to-end software development lifecycle: it
 - [ ] On failure: analyze, debug, fix, and repeat until the phase goal is met.
 - [ ] Unify access to logs and diagnostics (files, DB, external log systems) for any run or phase.
 - [ ] Support spec-driven development workflows, skills, hooks, and autonomous (policy-gated) terminal execution.
+- [ ] Run orchestrator SDLC flows from **Cursor** using the editor-hosted model (no separate LLM API key for normal use) — see **HOST-01**.
 
 ### Out of Scope
 
