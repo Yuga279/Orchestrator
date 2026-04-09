@@ -1,0 +1,7 @@
+{
+  "allowedCommands": [
+    { "exe": "node" },
+    { "exe": "npm", "argsPrefix": ["run"] }
+  ],
+  "defaultTimeoutMs": 60000
+}
