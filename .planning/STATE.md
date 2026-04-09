@@ -29,6 +29,16 @@ See: `.planning/PROJECT.md` (updated 2026-04-09)
 ## Recent Decisions
 
 - Initialized with **YOLO** mode and **standard** granularity in `.planning/config.json` to match autonomous execution goals while keeping roadmap phases reviewable.
+- **Phase 1 context** captured: execution policy (argv-first, append-only audit incl. blocks), streaming + persistence keyed by run/step IDs; see `.planning/phases/01-foundation-safe-execution/01-CONTEXT.md`.
+- **Pitfalls doc** updated with REQ/phase index and mitigation mapping: `.planning/research/PITFALLS.md`.
+
+## Session continuity
+
+**Last session:** 2026-04-09 (Phase 1 discuss-phase)
+
+**Stopped At:** Phase 1 context gathered — ready for `/gsd:plan-phase 1`
+
+**Resume File:** `.planning/phases/01-foundation-safe-execution/01-CONTEXT.md`
 
 ---
-*Last updated: 2026-04-09 after project initialization*
+*Last updated: 2026-04-09 after Phase 1 context + PITFALLS traceability*
